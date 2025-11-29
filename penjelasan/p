@@ -1,0 +1,30 @@
+Penjelasan Fungsi-fungsi Todo List
+1. updateClock()
+Menampilkan jam dan tanggal secara real-time yang otomatis update setiap detik. Mengambil waktu saat ini dan memformatnya menjadi format jam (00:00:00) dan tanggal lengkap.
+
+2. addTodo()
+Menambahkan todo baru ke dalam list. Jika sedang dalam mode edit, maka akan mengupdate todo yang sudah ada. Fungsi ini mengambil nilai dari input text, time, dan date, lalu menyimpannya ke dalam array todos.
+
+3. deleteTodo(id)
+Menghapus todo tertentu berdasarkan ID yang diberikan. Menggunakan filter untuk menghapus todo dari array, lalu menyimpan perubahan dan menampilkan ulang list.
+
+4. editTodo(id)
+Mengaktifkan mode edit dengan mengisi form input menggunakan data dari todo yang dipilih. Data todo akan muncul di input field sehingga user bisa mengeditnya.
+
+5. toggleTodo(id)
+Mengubah status todo antara selesai dan belum selesai. Ketika diklik, checkbox akan berubah dan todo akan dicoret atau dikembalikan ke status aktif.
+
+6. filterTodos(filter)
+Memfilter tampilan todo berdasarkan kategori: All (semua), Active (belum selesai), atau Completed (sudah selesai). Mengubah tab yang aktif dan menampilkan ulang list sesuai filter.
+
+7. clearCompleted()
+Menghapus semua todo yang sudah ditandai selesai dalam satu kali klik. Menghitung jumlah todo yang selesai, menghapusnya dari array, lalu update tampilan.
+
+8. saveTodos()
+Menyimpan data todos ke localStorage browser sehingga data tidak hilang ketika page di-refresh atau browser ditutup. Data disimpan dalam format JSON.
+
+9. renderTodos()
+Menampilkan list todos ke halaman HTML. Membuat elemen HTML untuk setiap todo dengan checkbox, text, waktu, tanggal, dan tombol edit/delete. Juga menampilkan pesan jika list kosong.
+
+10. showNotification(message, type)
+Menampilkan notifikasi popup di pojok kanan atas selama 3 detik. Type bisa berupa 'success' (hijau), 'error' (merah), atau 'info' (ungu) untuk memberikan feedback ke user.

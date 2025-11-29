@@ -1,32 +1,50 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="styles.css">
-
+    <title>TODO App</title>
+    <link rel="stylesheet" href="src/style.css">
 </head>
 <body>
-    
-    <header class="navber">
-          <div class="continer"></div>
-            <div class="logo">
-                <h1>My Website</h1>  </div>
-                <input type="checkbox" id="menu-bar">
-                <label for="menu-bar">Menu</label>
-                <nav class="navbar">
-                    <a href="#home">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#services">Services</a>
-                    <a href="#contact">Contact</a>
-                </nav>
-            
+    <div class="container">
+        <div class="header">
+            <h1>T O D O</h1>
+            <div class="clock" id="clock">00:00:00</div>
+            <div class="date" id="date">Loading...</div>
+        </div>
 
+        <div class="input-container">
+            <div class="input-group">
+                <input type="text" id="todoInput" placeholder="Currently typing">
+            </div>
+            <div class="datetime-group">
+                <input type="time" id="todoTime">
+                <input type="date" id="todoDate">
+            </div>
+            <button class="btn-add" type="button" id="addBtn">Add Todo</button>
+        </div>
 
+        <div class="filter-tabs">
+            <button class="tab active" data-filter="all">All</button>
+            <button class="tab" data-filter="active">Active</button>
+            <button class="tab" data-filter="completed">Completed</button>
+            <button class="tab" data-filter="clear">Clear Completed</button>
+        </div>
 
-    </header>
-   
-  
+        <div class="todo-list" id="todoList">
+            <div class="empty-state">
+                <div class="empty-state-icon">📝</div>
+                <p>No todos yet. Add one to get started!</p>
+            </div>
+        </div>
+        <div class="todo-count" id="todoCount">0 items left</div>
+    </div>
+
+    <div class="notification" id="notification">
+        <span id="notificationText"></span>
+    </div>
+
+    <script src="script/script.js"></script>
 </body>
 </html>
